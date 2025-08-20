@@ -21,9 +21,9 @@ Authentication is optional — if enabled, users need to connect with a token.
 Clone the project and install dependencies:
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
-npm install
+git clone https://github.com/kisshan0/realtime-messaging.git
+cd realtime-messaging
+yarn install
 ```
 
 Make a `.env` file in the root:
@@ -38,7 +38,7 @@ AUTH_ENABLED=1
 ## Running the server
 
 ```bash
-npm start
+npm run start
 ```
 
 Server runs on:
